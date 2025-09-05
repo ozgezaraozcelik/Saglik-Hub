@@ -1,0 +1,153 @@
+{
+  "diets": [
+    {
+      "title": "Ketojenik Diyet",
+      "color": "bg-yellow-100",
+      "textColor": "text-yellow-800",
+      "items": [
+        "Kahvaltı: Yumurta + avokado",
+        "Öğle: Izgara tavuk + sebzeler",
+        "Ara: Zeytin + badem",
+        "Akşam: Somon + ıspanak"
+      ]
+    },
+    {
+      "title": "Vegan Enerji",
+      "color": "bg-green-100",
+      "textColor": "text-green-800",
+      "items": [
+        "Kahvaltı: Chia pudingi",
+        "Öğle: Kinoa salatası",
+        "Ara: Muz + badem",
+        "Akşam: Sebzeli mercimek"
+      ]
+    },
+    {
+      "title": "Akdeniz Diyeti",
+      "color": "bg-blue-100",
+      "textColor": "text-blue-800",
+      "items": [
+        "Kahvaltı: Zeytin + peynir + domates",
+        "Öğle: Izgara balık + roka salatası",
+        "Ara: Fındık + meyve",
+        "Akşam: Zeytinyağlı sebzeler"
+      ]
+    },
+    {
+      "title": "Vejetaryen Kas Diyeti",
+      "color": "bg-pink-100",
+      "textColor": "text-pink-800",
+      "items": [
+        "Kahvaltı: Lor + yumurta",
+        "Öğle: Nohut + kinoa",
+        "Ara: Protein bar",
+        "Akşam: Sebzeli omlet"
+      ]
+    },
+    {
+      "title": "Düşük Karbonhidrat",
+      "color": "bg-red-100",
+      "textColor": "text-red-800",
+      "items": [
+        "Kahvaltı: Yumurta + ıspanak",
+        "Öğle: Hindi + brokoli",
+        "Ara: Ceviz",
+        "Akşam: Tavuk salata"
+      ]
+    },
+    {
+      "title": "Yüksek Protein Planı",
+      "color": "bg-purple-100",
+      "textColor": "text-purple-800",
+      "items": [
+        "Kahvaltı: Lor peyniri + ceviz",
+        "Öğle: Tavuk sote + kinoa",
+        "Ara: Protein shake",
+        "Akşam: Izgara et + haşlanmış sebzeler"
+      ]
+    },
+    {
+      "title": "Glutensiz Diyet",
+      "color": "bg-orange-100",
+      "textColor": "text-orange-800",
+      "items": [
+        "Kahvaltı: Glutensiz ekmek + peynir",
+        "Öğle: Mısır makarna + sebze sote",
+        "Ara: Yoğurt + meyve",
+        "Akşam: Fırın tavuk + patates"
+      ]
+    }
+  ],
+  "workouts": [
+    {
+      "title": "Başlangıç Seviye",
+      "color": "bg-indigo-100",
+      "textColor": "text-indigo-800",
+      "items": ["5 dk yürüyüş", "10 squat", "10 şınav", "15 crunch"]
+    },
+    {
+      "title": "Orta Seviye HIIT",
+      "color": "bg-purple-100",
+      "textColor": "text-purple-800",
+      "items": [
+        "30 sn burpee",
+        "30 sn plank",
+        "30 sn jumping jack",
+        "20 sn dinlen"
+      ]
+    },
+    {
+      "title": "Koşu Planı",
+      "color": "bg-gray-100",
+      "textColor": "text-gray-800",
+      "items": ["Isınma yürüyüşü", "10 dk koşu", "2 dk yürüyüş", "Soğuma"]
+    },
+    {
+      "title": "Yoga Rutini",
+      "color": "bg-teal-100",
+      "textColor": "text-teal-800",
+      "items": ["5 dk nefes", "Sun Salutation", "Stretching", "Meditasyon"]
+    }
+  ],
+  "mental": [
+    {
+      "title": "Sabah Rutinleri",
+      "color": "bg-yellow-100",
+      "textColor": "text-yellow-800",
+      "items": [
+        "Güne minnettarlıkla başla",
+        "5 dk derin nefes",
+        "Soğuk duş",
+        "Planlama defteri"
+      ]
+    },
+    {
+      "title": "Stresle Başa Çıkma",
+      "color": "bg-red-100",
+      "textColor": "text-red-800",
+      "items": [
+        "Nefes egzersizi",
+        "Yavaş yürüyüş",
+        "Müzik dinleme",
+        "Journaling"
+      ]
+    },
+    {
+      "title": "Gece Rutinleri",
+      "color": "bg-indigo-100",
+      "textColor": "text-indigo-800",
+      "items": [
+        "Ekransız 1 saat",
+        "Bitki çayı",
+        "Kitap okuma",
+        "Nefes farkındalığı"
+      ]
+    },
+    {
+      "title": "Odaklanma Artırıcılar",
+      "color": "bg-teal-100",
+      "textColor": "text-teal-800",
+      "items": ["Pomodoro", "To-do list", "Telefonu sessize alma", "Meditasyon"]
+    }
+  ]
+}
